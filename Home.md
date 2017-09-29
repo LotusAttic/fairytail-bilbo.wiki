@@ -7,5 +7,5 @@
 ***
 
 See also:  
-[Manual]()  
-[Bilbo's Code]()
+[Manual](https://github.com/LotusAttic/fairytail-bilbo/wiki/Manual)  
+[Bilbo's Code](https://github.com/LotusAttic/fairytail-bilbo/wiki/Bilbo's Code)
