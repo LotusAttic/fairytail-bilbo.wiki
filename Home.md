@@ -8,4 +8,4 @@
 
 See also:  
 [Manual](https://github.com/LotusAttic/fairytail-bilbo/wiki/Manual)  
-[Bilbo's Code](https://github.com/LotusAttic/fairytail-bilbo/wiki/Bilbo's Code)
+[Bilbo's Code](https://github.com/LotusAttic/fairytail-bilbo/wiki/Bilbo's-Code)
